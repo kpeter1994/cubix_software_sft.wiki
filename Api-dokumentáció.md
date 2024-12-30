@@ -58,7 +58,7 @@ Válasz:
 
 # Stock API
 ## Árfolyam lekérése 
-### Endpoint: GET /history-price
+### Endpoint: `GET /history-price`
 Leírás: Lekéri a megadott részvény történeti árfolyamadatait.
 
 **Kérelem paraméterek:**
@@ -112,7 +112,7 @@ Válasz:
 `}`
 
 ## Részvények hozzáadása portfólióhoz
-### Endpoint: POST /add-shares-to-portfolio
+### Endpoint: `POST /add-shares-to-portfolio`
 Leírás: Részvények hozzáadása a portfólióhoz.
 
 Kérelem:
@@ -132,7 +132,7 @@ Válasz:
 `}`
 
 ## Részvények lekérése portfólióhoz
-### Endpoint: GET /get-shares-for-portfolio
+### Endpoint: `GET /get-shares-for-portfolio`
 Leírás: Egy adott portfólió részvényeinek lekérése.
 
 Kérelem paraméter:
@@ -149,7 +149,7 @@ Válasz:
   `]`
 `}`
 ## Portfólió törlése
-### Endpoint: DELETE /delete-portfolio
+### Endpoint: `DELETE /delete-portfolio`
 Leírás: Egy adott portfólió törlése.
 
 Kérelem paraméter:
@@ -160,7 +160,7 @@ Válasz:
   `"message": "Portfólió törölve"`
 `}`
 ## Részvény törlése portfólióból
-### Endpoint: DELETE /delete-share-from-portfolio
+### Endpoint: `DELETE /delete-share-from-portfolio`
 Leírás: Egy adott részvény törlése egy portfólióból.
 
 Kérelem paraméterek:
@@ -172,7 +172,7 @@ Válasz:
   `"message": "Részvény törölve"`
 `}`
 ## Portfólió visszadás 
-### Endpoint: GET /get-portfolio-details
+### Endpoint: `GET /get-portfolio-details`
 Leírás: Visszaadja a portfóliót, ami tartalmazza a részvény bekerülési értékét, az aktuális árfolyamát és a változást %-ban megadva.
 
 Válasz:
@@ -195,4 +195,15 @@ Válasz:
 	`],`
 	`"portfolio_id": 4,`
 	`"portfolio_name": "Teszt portfolio"`
+`}`
+
+
+
+## Részvény aktuális ár
+### Endpoint: `GET/current-price`
+Leírás: Lekérdezi megadott részvény árát
+Válasz:
+`{`
+	`"current_price": 194.0399932861328,`
+	`"stock_symbol": "GOOG"`
 `}`
