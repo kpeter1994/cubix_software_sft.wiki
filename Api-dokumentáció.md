@@ -171,3 +171,28 @@ Válasz:
 `{`
   `"message": "Részvény törölve"`
 `}`
+## Portfólió visszadás 
+### Endpoint: GET /get-portfolio-details
+Leírás: Visszaadja a portfóliót, ami tartalmazza a részvény bekerülési értékét, az aktuális árfolyamát és a változást %-ban megadva.
+
+Válasz:
+`{`
+	`"details": [`
+		`{`
+			`"change_percentage": 70.11,`
+			`"cost_value": "150.25",`
+			`"current_price": 255.58999633789062,`
+			`"quantity": 10,`
+			`"share_id": "AAPL"`
+		`},`
+		`{`
+			`"change_percentage": 29.14,`
+			`"cost_value": "150.25",`
+			`"current_price": 194.0399932861328,`
+			`"quantity": 10,`
+			`"share_id": "GOOG"`
+		`}`
+	`],`
+	`"portfolio_id": 4,`
+	`"portfolio_name": "Teszt portfolio"`
+`}`
