@@ -210,7 +210,7 @@ Válasz:
 `}`
 
 ## Keresés név vagy symbol alapján
-### Endpoint: `/search`
+### Endpoint:`GET `/search`
 Leírás: Lekérdezi a részvényt név vagy symbolum alapján, adatbázison keresztül
 
 Válasz:
