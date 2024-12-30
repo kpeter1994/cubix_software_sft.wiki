@@ -200,7 +200,7 @@ Válasz:
 
 
 ## Részvény aktuális ár
-### Endpoint: `GET/current-price`
+### Endpoint: `GET /current-price`
 Leírás: Lekérdezi megadott részvény árát
 
 Válasz:
