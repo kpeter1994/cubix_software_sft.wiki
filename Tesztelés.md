@@ -47,7 +47,9 @@ get_user_portfolios: A felhasználó összes portfóliójának lekérése
 
 Tesztelés: A felhasználó portfólióinak lekérése.
 Várható eredmény: A portfóliók helyes visszaadása.
+
 Példa tesztkód:
+
 `class TestPortfolioController(unittest.TestCase):`
     `@patch("model.portfolio.Portfolio.create_portfolio")`
     `@patch("model.share.Share.create_share")`
