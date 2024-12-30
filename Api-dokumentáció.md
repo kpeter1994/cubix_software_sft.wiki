@@ -208,3 +208,16 @@ Válasz:
 	`"current_price": 194.0399932861328,`
 	`"stock_symbol": "GOOG"`
 `}`
+
+## Keresés név vagy symbol alapján
+### Endpoint: `/search`
+Leírás: Lekérdezi a részvényt név vagy symbolum alapján, adatbázison keresztül
+
+Válasz:
+`{`
+	`"currency": "USD",`
+	`"market_price": 454.13,`
+	`"name": "Tesla, Inc.",`
+	`"sector": "Consumer Cyclical",`
+	`"symbol": "TSLA"`
+`}`
