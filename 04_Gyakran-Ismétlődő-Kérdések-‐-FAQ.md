@@ -1,9 +1,9 @@
 ## Hogyan regisztrálhatok új felhasználót?
 A regisztrációhoz meg kell adnod a következő adatokat miután a Create account menüpontot választod a főoldalon:
 
+* Teljes név (name)
 * Felhasználónév (username)
 * Jelszó (password)
-* Teljes név (name)
 
 Ha a felhasználónév már foglalt, hibaüzenetet fogsz kapni.
 
