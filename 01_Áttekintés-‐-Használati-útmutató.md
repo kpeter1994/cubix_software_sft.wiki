@@ -2,6 +2,21 @@
 
 A projekt egy portfóliókezelő alkalmazás, amely lehetővé teszi a felhasználók számára, hogy saját portfóliót hozzanak létre, és ehhez részvényeket adhassanak hozzá. Az alkalmazás az aktuális piaci adatok alapján folyamatosan frissíti a portfólió értékét, valamint megmutatja, hogy a hozzáadott részvények vásárlási értékéhez képest mekkora a nyereség vagy a veszteség. Fontos megjegyezni, hogy az alkalmazás nem kínál lehetőséget részvényvásárlásra vagy kereskedésre, csak a portfólió nyilvántartását és elemzését teszi lehetővé.
 
+# Használt Technológiák
+A projekt megvalósítása során a következő technológiai stack-et alkalmaztuk:
+
+## Python – Flask (Backend)
+A Flask keretrendszer felelős az alkalmazás backend funkcióinak kezeléséért, beleértve a felhasználói beléptetést, autentikációt és az adatok lekérdezését.
+
+## Nuxt.js (Frontend)
+A Nuxt.js biztosítja az alkalmazás frontend felületét, amely magában foglalja a felhasználói bejelentkezést és a portfóliók kezelésére szolgáló fő oldalt.
+
+## SQLite (Adatbázis)
+Az SQLite adatbázis tárolja a felhasználók regisztrációs és beléptetési információit, például a felhasználóneveket, hashelt jelszavakat, valamint a portfóliókhoz és részvényekhez kapcsolódó adatokat.
+
+## Webszerver (Hosting)
+Az alkalmazás egy saját webszerverről fut, amely lehetővé teszi a helyi fejlesztést, Docker konténeres futtatást és távoli elérhetőséget a [weben](https://cubix.createweb.hu/login) keresztül.
+
 # Funkciók
 
 * Regisztráció és bejelentkezés: A felhasználók biztonságosan regisztrálhatnak és bejelentkezhetnek.
