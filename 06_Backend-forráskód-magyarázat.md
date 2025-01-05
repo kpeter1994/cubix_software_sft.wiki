@@ -118,3 +118,158 @@ A DoesNotExist kivétel a nem létező adatok kezelésére szolgál.
 A metódusok kivételkezelést használnak, hogy a hibák könnyen diagnosztizálhatók legyenek.
 
 Az ISO 8601 formátum biztosítja a dátumok szabványos megjelenítését.
+
+## Routek
+### Auth Route
+Az auth útvonalak a felhasználók hitelesítésére és regisztrációjára szolgálnak.
+
+`Register (/register, POST)`
+
+Célja: Új felhasználó regisztrálása.
+Adatbevitel:
+`username (str)`: Felhasználónév.
+
+`password (str)`: Jelszó.
+`name (str)`: Teljes név (opcionális).
+
+Válasz:
+Sikeres regisztráció esetén JSON objektum az új felhasználó adataival.
+Hiba esetén megfelelő hibaüzenet és HTTP státuszkód.
+
+***
+
+`Login (/login, POST)`
+
+**Célja:** Felhasználó beléptetése a rendszerbe.
+Adatbevitel:
+
+`username (str)`: Felhasználónév.
+
+`password (str)`: Jelszó.
+
+**Válasz:**
+Sikeres bejelentkezés esetén a felhasználó hitelesítési tokenje.
+
+***
+
+`Verification (/verification, GET)`
+
+**Célja:** Ellenőrizni, hogy a felhasználó hitelesítve van-e.
+Hitelesítés szükséges: Igen.
+
+**Válasz:**
+Sikeres hitelesítés esetén a felhasználó adatai.
+
+### Stock Route
+A stock útvonalak részvényekkel és portfóliókezeléssel kapcsolatos műveleteket támogatnak.
+
+`History Price (/history-price, GET)`
+
+**Célja:**Egy részvény történeti áradatainak lekérése adott időszakra.
+
+**Adatbevitel:**
+
+`stock_symbol (str)`: A részvény szimbóluma (pl. AAPL).
+
+`start (str)`: Kezdődátum (YYYY-MM-DD).
+
+`end (str)`: Végdátum (YYYY-MM-DD).
+
+**Válasz:**
+Az adott időszakra vonatkozó gyertyatartó adatok.
+
+***
+
+`Create Portfolio (/create-portfolio, POST)`
+
+**Célja:** Új portfólió létrehozása a felhasználó számára.
+
+**Adatbevitel:**
+
+`name (str):` Portfólió neve.
+
+`description (str):` Portfólió leírása (opcionális).
+
+**Válasz:**
+Az új portfólió azonosítója.
+
+***
+
+**Get User Portfolios (/get-user-portfolios, GET)**
+
+**Célja:**A felhasználó összes portfóliójának lekérdezése.
+
+**Válasz:**
+A felhasználó portfólióinak listája.
+
+`Add Shares to Portfolio (/add-shares-to-portfolio, POST)`
+
+**Célja:** Részvények hozzáadása egy adott portfólióhoz.
+
+**Adatbevitel:**
+
+`portfolio_id (int):` A portfólió azonosítója.
+
+`share_data (list):` A részvények adatai (pl. részvény szimbólum és mennyiség).
+
+***
+
+`Get Shares for Portfolio (/get-shares-for-portfolio, GET)`
+
+**Célja:** Egy adott portfólióhoz tartozó részvények lekérdezése.
+
+**Adatbevitel:**
+
+`portfolio_id (int)`: A portfólió azonosítója.
+
+***
+
+`Delete Portfolio (/delete-portfolio, DELETE)`
+
+**Célja:** Egy portfólió törlése.
+
+**Adatbevitel:**
+
+`portfolio_id (int)`: A törlendő portfólió azonosítója.
+
+***
+
+`Delete Share from Portfolio (/delete-share-from-portfolio, DELETE)`
+
+**Célja:** Egy részvény eltávolítása egy adott portfólióból.
+
+**Adatbevitel:**
+
+`portfolio_id (int)`: A portfólió azonosítója.
+
+`share_id (int)`: A törlendő részvény azonosítója.
+
+***
+
+`Get Portfolio Details (/get-portfolio-details, GET)`
+
+**Célja:** Egy adott portfólió részletes adatainak lekérdezése.
+
+**Adatbevitel:**
+
+`portfolio_id (int)`: A portfólió azonosítója.
+
+***
+
+`Current Price (/current-price, GET)`
+
+**Célja:** Egy részvény aktuális árfolyamának lekérdezése.
+
+**Adatbevitel:**
+
+`stock_symbol (str)`: A részvény szimbóluma.
+
+***
+
+`Search Stock (/search, GET)`
+
+**Célja:** Részvények keresése szöveges kifejezés alapján.
+
+**Adatbevitel:**
+
+`query (str):` Keresési kifejezés.
