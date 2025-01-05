@@ -40,3 +40,11 @@ Abban az esetben ha törölni szeretnéd a portfóliót, a szerver "Portfolio t�
 
 ## Hogyan tudom megnézni a portfólióm részleteit?
 Ha van meglévő portfóliód,akkor a ">" ikonra kattintva tudod megnézni a részleteket, ugyan itt tudsz részvényeket hozzáadni.A rendszer visszaadja a részvények aktuális árait és a költségértékekhez viszonyított százalékos változást.
+
+## Van lehetőségem letölteni a kimutatásokat?
+![image](https://github.com/user-attachments/assets/badfa4d7-08e2-4b97-9a4e-671c377e8801)
+ Igen, a hamburger menü megnyomásával, megjelennek a letöltési lehetőségek.
+A kimutatott részvényeket le lehet tölteni SVG, PNG és CSV file formátumban is.
+
+## Nem látom a menü pontokat a hamburger menü lenyitásakor.
+Ismert hiba, dolgozunk a mihamarabbi javításán!
