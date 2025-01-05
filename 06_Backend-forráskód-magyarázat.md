@@ -273,3 +273,50 @@ A felhasználó portfólióinak listája.
 **Adatbevitel:**
 
 `query (str):` Keresési kifejezés.
+
+## .toml file
+
+A pyproject.toml fájl egy szabványosított konfigurációs fájl, amelyet a Python-projektekhez használnak. Tartalmazza a projekt metaadatait, függőségeit és az építési folyamat specifikációját. Ebben az esetben a fájl a következő szekciókat tartalmazza:
+
+### [build-system]
+`requires`: Meghatározza, hogy a projekt építéséhez mely csomagok szükségesek.
+
+`setuptools>=42`: A projekt építésére használt eszköz.
+
+`wheel`: Szükséges a Python csomagolásának támogatásához.
+
+`build-backend`: Az építési folyamatot a setuptools.build_meta kezeli.
+
+### [project]
+`name`: A projekt neve (portfolio).
+
+`version`: A projekt aktuális verziója (0.1.0).
+
+`description`: Rövid leírás a projektről (Portfolió).
+
+`authors`: A projekt szerzőinek listája, névvel és e-mail címmel.
+
+`dependencies`: A projekt által használt külső függőségek, például:
+
+`flask`: A webes keretrendszer.
+
+`bcrypt`: A jelszavak hashelésére.
+
+`PyJWT`: JSON Web Token kezeléséhez.
+
+`peewee`: Egy könnyű ORM az adatbázisok kezeléséhez.
+
+`flask-cors`: CORS támogatás hozzáadására.
+
+`yfinance`: Pénzügyi adatok lekérdezésére.
+
+`pytest`: A tesztelési keretrendszer.
+
+### [tool.setuptools]
+
+`packages`: A projekt könyvtárai, amelyeket csomagként kell kezelni:
+`db`: Adatbázis kezelés.
+`model`: Az adatmodellek.
+`routes`: Az API útvonalai.
+`controller`: Az üzleti logikát kezelő kontrollerek.
+`middleware`: Köztes rétegek, például autentikáció.
