@@ -31,11 +31,19 @@ Az alkalmazás egy saját webszerverről fut, amely lehetővé teszi a helyi fej
 * Nyisd meg az alkalmazást, és hozz létre egy fiókot a regisztrációs felületen. (Create account)
 * Add meg a szükséges adatokat (Név, e-mail cím, jelszó).
 
+## Részvények keresése:
+* A dashboardon írd be azt a stock symbolt (például AAPL, GOOG, TSLA), melynek az értékeit szeretnéd lekérni historikusan, és nyomd meg a "Keresés" gombot.
+
 ## Portfólió létrehozása:
-* A bejelentkezés után hozd létre a saját portfóliódat, a jobb oldalt található "Új portfólió" gomb segítségével.
+* A bejelentkezés után hozd létre a saját portfóliódat, a jobb oldalt található "Új portfólió" gomb segítségével. Adj neki egy nevet, és egy leírást (opcionális).
 
 ## Részvények hozzáadása:
 * Keresd meg a hozzáadni kívánt részvényeket, és add meg a vásárlási árat és mennyiséget a "Részvény hozzáadása" gomb segítségével".
 
 ## Portfólió nyomon követése:
 * Az alkalmazás automatikusan frissíti a részvények aktuális értékét, és megmutatja a nyereséget vagy veszteséget a kiválasztott portfólión belül.
+
+## Részvények letöltése:
+![image](https://github.com/user-attachments/assets/badfa4d7-08e2-4b97-9a4e-671c377e8801)
+A hamburger menü megnyomásával, megjelennek a letöltési lehetőségek.
+A kimutatott részvényeket le lehet tölteni SVG, PNG és CSV file formátumban is.
