@@ -315,8 +315,13 @@ A pyproject.toml fájl egy szabványosított konfigurációs fájl, amelyet a Py
 ### [tool.setuptools]
 
 `packages`: A projekt könyvtárai, amelyeket csomagként kell kezelni:
+
 `db`: Adatbázis kezelés.
+
 `model`: Az adatmodellek.
+
 `routes`: Az API útvonalai.
+
 `controller`: Az üzleti logikát kezelő kontrollerek.
+
 `middleware`: Köztes rétegek, például autentikáció.
