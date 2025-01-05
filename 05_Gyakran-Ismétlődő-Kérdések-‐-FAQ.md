@@ -43,7 +43,8 @@ Ha van meglévő portfóliód,akkor a ">" ikonra kattintva tudod megnézni a ré
 
 ## Van lehetőségem letölteni a kimutatásokat?
 ![image](https://github.com/user-attachments/assets/badfa4d7-08e2-4b97-9a4e-671c377e8801)
- Igen, a hamburger menü megnyomásával, megjelennek a letöltési lehetőségek.
+
+Igen, a hamburger menü megnyomásával, megjelennek a letöltési lehetőségek.
 A kimutatott részvényeket le lehet tölteni SVG, PNG és CSV file formátumban is.
 
 ## Nem látom a menü pontokat a hamburger menü lenyitásakor.
